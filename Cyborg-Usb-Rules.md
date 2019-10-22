@@ -1,0 +1,1 @@
+This page is about the rules made on the cyborg so that you dont have to write ..USB* in the code. 
