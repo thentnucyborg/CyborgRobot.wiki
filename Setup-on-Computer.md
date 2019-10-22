@@ -5,5 +5,5 @@ This is a page about everything that needs to be installed or set up on a comput
 
 
 
-## Rules ##
-For how to setup,edit or make new rules so that you can use the chosen name instead of .../ttyUSB* in the code, go to the rule page in this wiki. 
+### Rules ###
+For how to setup, edit or make new rules so that you can use the chosen name instead of .../ttyUSB* in the code, go to the rule page in this wiki. 
