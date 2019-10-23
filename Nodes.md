@@ -1,4 +1,5 @@
 Write about each node!
+Give each node it's own page. 
 
 audio
 
