@@ -1,3 +1,5 @@
+Give each topic it's own page on the wiki.
+
 Pioneer LX Robot
 
 Led dome
