@@ -6,7 +6,7 @@ The designated names are:
 - Mode Selector Box: mode_selector_box
 - Zed Camera: zed_camera
 
-Take a look at the file _CyborgUsbRules_ in the _CyborgRobotInfo_ folder in the workspace for what the rules are. Have a look at this website for more information about writing udev rules: http://www.reactivated.net/writing_udev_rules.html#sysfstree
+Take a look at the file _CyborgUsbRules_ in the _CyborgRobotInfo_ folder in the workspace for what the rules are. You can copy them into a new rule file (with the name below) if you need them on your computer, and don't need to add new rules. Have a look at this website for more information about writing udev rules: http://www.reactivated.net/writing_udev_rules.html#sysfstree. In this ( <-- the linked website) they use _udevinfo_ which doesn't exist anymore, use _udevadm_ instead as the commands below use. 
 
 Remember to change the rules if any of the components are changed.
 
