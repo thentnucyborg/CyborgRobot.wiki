@@ -7,7 +7,7 @@ The designated names are:
 - Zed Camera: zed_camera
 
 Take a look at the file _CyborgUsbRules_ in the _CyborgRobotInfo_ folder in the workspace for what the rules are. You can copy them into a new rule file (with the name below) if you need them on your computer, and don't need to add new rules. Have a look at this website for more information about writing udev rules: http://www.reactivated.net/writing_udev_rules.html#sysfstree. In this ( <-- the linked website) they use 
-`udevinfo` which doesn't exist anymore, use `udevadm` instead as the commands below use.
+`udevinfo` which doesn't exist anymore, use `udevadm info` instead as the commands below use. The same goes for `udevtrigger`and `udevcontrol`.
 
 Remember to change the rules if any of the components are changed.
 
