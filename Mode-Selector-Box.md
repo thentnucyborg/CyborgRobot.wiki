@@ -26,9 +26,10 @@ Two new functions have been added, `present_modes` and `present_current_mode`.
 ### Shutdown Aria ###
 The **Aria Demo**-mode differs from the other modes available, as it is run as an application, which can be shut down with a "SIGINT" signal. When shutting down **Aria Demo**, the **Shutdown ARIA** script is ran. This script runs the following sequence:
 
-`rosnode kill −a
-
-killall −SIGINT demo`
+```bash
+rosnode kill −a
+killall −SIGINT demo
+```
 
 Where the first command kills all ROS-nodes, and the second one signals the demo application. 
 
