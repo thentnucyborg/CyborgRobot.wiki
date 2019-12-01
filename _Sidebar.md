@@ -6,6 +6,7 @@
 * [Nodes](https://github.com/thentnucyborg/CyborgRobot/wiki/Nodes)
   * [Audio](https://github.com/thentnucyborg/CyborgRobot/wiki/Audio)
   * [Led Dome](https://github.com/thentnucyborg/CyborgRobot/wiki/Led-Dome)
+  * [Mode Selector Box](https://github.com/thentnucyborg/CyborgRobot/wiki/Mode-Selector-Box)
 * [Hardware](https://github.com/thentnucyborg/CyborgRobot/wiki/Hardware)
   * []()
 * [software](https://github.com/thentnucyborg/CyborgRobot/wiki/Software)
