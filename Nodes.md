@@ -1,24 +1,13 @@
-Write about each node!
-Give each node it's own page. 
+Here https://www.ntnu.no/wiki/display/cyborg/ROS+state-machine you can find an overview of the ROS statemachine and all the nodes. 
 
-audio
 
-navigation
-
-behaviour
-
-event scheduler
-
-primary states
-
-aria
-
-arnl
-
-led dome
-
-mode selector
-
-controller
-
-andre?
+Missiong nodes on the wiki:
+* navigation
+* behaviour
+* event scheduler
+* primary states
+* aria
+* arnl
+* led dome
+* mode selector
+* controller
