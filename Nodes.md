@@ -3,11 +3,6 @@ Here https://www.ntnu.no/wiki/display/cyborg/ROS+state-machine you can find an o
 
 Missiong nodes on the wiki:
 * navigation
-* behaviour
-* event scheduler
-* primary states
 * aria
 * arnl
-* led dome
-* mode selector
 * controller
