@@ -9,11 +9,15 @@ The designated names are:
 Take a look at the file _CyborgUsbRules_ in the _CyborgRobotInfo_ folder in the workspace for what the rules are. You can copy them into a new rule file (with the name below) if you need them on your computer, and don't need to add new rules. Have a look at this website for more information about writing udev rules: http://www.reactivated.net/writing_udev_rules.html#sysfstree. In this ( <-- the linked website) they use 
 `udevinfo` which doesn't exist anymore, use `udevadm info` instead as the commands below use. The same goes for `udevtrigger`and `udevcontrol`.
 
-Remember to change the rules if any of the components are changed.
+Remember to change the rules if any of the components are changed, and add any changes to the rule file in the `CyborgRobotInfo/CyborgUsbRules.txt` file.
 
 The udev rule file should be named: _90_cyborg_usb_rules.rules_
 
-## Setting up the rules on a new or reset computer ## 
+## Setting up the existing rules on a new or reset computer ## 
+Assuming the `CyborgUsbRules` file is up-to-date, copy all the rules from that file. Create a new file called _90_cyborg_usb_rules.rules_ and save it in the `/etc/udev/rules.d/` directory. Then do point 4 below to update and confirm that the rules work.
+
+
+## Creating a new rule ## 
 1. Plug in your device and find out what port its connected to. Depending on what it is, it might be ttyUSB* or video*, or something else. 
 2. Get udev info about each device by running the commands below. The output from the first should look something like this `/devices/platform/tegra-xhci/usb1/1-3/1-3.3/1-3.3:1.0/tty/ttyUSB0`. Use that as the path in the second command.
 
