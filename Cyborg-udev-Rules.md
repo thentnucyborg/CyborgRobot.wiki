@@ -38,8 +38,9 @@ Assuming the `CyborgUsbRules` file is up-to-date, copy all the rules from that f
 
 
 ## Possible Errors ##
-If you encounter a "permission denied" error when using the rules, it might be because one or several have been bound to an event instead of the usbport. To check go to /dev/ write " ls -l <rulename> and if it's shown as an event. 
-- Try using "sudp rm <rulename> to remove the rule and then update the rules using "sudo udevadm control --reload, and then "sudo udevadm trigger" in that order. This should reload the rules. 
+If you encounter a "permission denied" error when using the rules, it might be because one or several have been bound to an event instead of the usbport. To check the rule in /dev write "ls -l <rulename> and see what it points to. If it is a ttyUSB* then it should be working, otherwise it might be pointing to and event. In the event case try:
+
+- Write "sudp rm <rulename>" to delete the rule from /dev and then reload the rules using "sudo udevadm control --reload", and then "sudo udevadm trigger" in that order. This should add the rule to /dev again. Check it again to see if it's working.
 
 
 
