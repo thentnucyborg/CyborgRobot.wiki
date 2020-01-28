@@ -42,6 +42,7 @@ If you encounter a "permission denied" error when using the rules, it might be b
 
 - Write `sudp rm <rulename>` to delete the rule from /dev and then reload the rules using `sudo udevadm control --reload`, and then `sudo udevadm trigger`, in that order. This should add the rule to /dev again. Check it again to see if it's working.
 
+Another reason for "permission denied" might be that you are not added to the _dialout_ group. To add your user, run the command `sudo usermod -a -G dialout <user>`
 
 
 ## Rule Examples ##
