@@ -1,6 +1,6 @@
 Welcome to the CyborgRobot wiki!
 
-Where to find information.:
+Where to find information:
 - This wiki!
 - READMEs within the repo
 - See the [overview wiki on ntnu.no](https://www.ntnu.no/wiki/display/cyborg) for some general info
