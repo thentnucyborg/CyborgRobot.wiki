@@ -12,4 +12,4 @@
   * [Mode Selector Box](https://github.com/thentnucyborg/CyborgRobot/wiki/Mode-Selector-Box)
   * [Primary States](https://github.com/thentnucyborg/CyborgRobot/wiki/Primary-States)
 * [Hardware](https://github.com/thentnucyborg/CyborgRobot/wiki/Hardware)
-* [software](https://github.com/thentnucyborg/CyborgRobot/wiki/Software)
+* [Software](https://github.com/thentnucyborg/CyborgRobot/wiki/Software)
