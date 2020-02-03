@@ -3,7 +3,7 @@
 * Miscellaneous
   * [Udev Rules](https://github.com/thentnucyborg/CyborgRobot/wiki/Cyborg-udev-Rules)
   * [Setup on a computer](https://github.com/thentnucyborg/CyborgRobot/wiki/Setup-on-Computer)
-  * [Issue and error tracking](https://github.com/thentnucyborg/CyborgRobot/wiki/Issure-tracking)
+  * [Issue and error tracking](https://github.com/thentnucyborg/CyborgRobot/wiki/Issue-tracking)
 * [Nodes](https://github.com/thentnucyborg/CyborgRobot/wiki/Nodes)
   * [Audio](https://github.com/thentnucyborg/CyborgRobot/wiki/Audio)
   * [Behaviour](https://github.com/thentnucyborg/CyborgRobot/wiki/Behaviour)
