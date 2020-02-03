@@ -3,6 +3,8 @@
 This is a page about everything that needs to be installed or set up on a computer that is used for testing and developing. 
 (make anoter page for setup of the cyborg)
 
+Also see README in [CyborgRobot/setup/](https://github.com/thentnucyborg/CyborgRobot/tree/master/setup)
+
 
 
 ### Rules ###
