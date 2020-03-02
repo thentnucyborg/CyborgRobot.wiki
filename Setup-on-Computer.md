@@ -8,4 +8,4 @@ Also see README in [CyborgRobot/setup/](https://github.com/thentnucyborg/CyborgR
 
 
 ### Rules ###
-For how to setup, edit or make new rules so that you can use the chosen name instead of .../ttyUSB* in the code, go to the rule page in this wiki. 
+For how to setup, edit or make new rules so that you can use the chosen name instead of .../ttyUSB* in the code, go to the udev rule page in this wiki. 
