@@ -4,6 +4,8 @@
   * [Udev Rules](https://github.com/thentnucyborg/CyborgRobot/wiki/Cyborg-udev-Rules)
   * [Setup on a computer](https://github.com/thentnucyborg/CyborgRobot/wiki/Setup-on-Computer)
   * [Issue and error tracking](https://github.com/thentnucyborg/CyborgRobot/wiki/Issue-tracking)
+
+Moved to https://www.ntnu.no/wiki/display/cyborg/
 * [Nodes](https://github.com/thentnucyborg/CyborgRobot/wiki/Nodes)
   * [Audio](https://github.com/thentnucyborg/CyborgRobot/wiki/Audio)
   * [Behaviour](https://github.com/thentnucyborg/CyborgRobot/wiki/Behaviour)
