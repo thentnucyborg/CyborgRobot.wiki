@@ -1,5 +1,3 @@
-Welcome to the CyborgRobot wiki!
-
 Where to find information:
 - This wiki (don't use this wiki anymore)
 - READMEs within the repo
