@@ -9,3 +9,4 @@ Where to find information:
 
 TO DO
 - [ ] Update [Confluence wiki](https://www.ntnu.no/wiki/display/cyborg/)
+- [ ] Update repo READMEs
