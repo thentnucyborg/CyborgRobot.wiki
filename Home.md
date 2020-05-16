@@ -9,4 +9,4 @@ TO DO
 - [ ] Update [Confluence wiki](https://www.ntnu.no/wiki/display/cyborg/)
 - [ ] Update repo READMEs
 
-Old pages moved to the [Confluence wiki](https://www.ntnu.no/wiki/display/cyborg/): [Nodes](https://github.com/thentnucyborg/CyborgRobot/wiki/Nodes)
+Old pages moved to the Confluence wiki: [Nodes](https://github.com/thentnucyborg/CyborgRobot/wiki/Nodes)
