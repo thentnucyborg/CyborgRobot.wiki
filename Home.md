@@ -8,9 +8,5 @@ Where to find information:
 
 ---
 
-TO DO!
-- [ ] add things from the other website (the wiki) 
-- [ ] add things from box??
-- [ ] update all the other pages
-- [ ] skrive hvor man kan finne mer info / typ hvilke mastere/prosjektoppgaver hvor ting ble implementert etc.
-- [ ] write this page..
+TO DO
+- [ ] Update [Confluence wiki](https://www.ntnu.no/wiki/display/cyborg/)
