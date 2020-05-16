@@ -8,3 +8,8 @@ Where to find information:
 TO DO
 - [ ] Update [Confluence wiki](https://www.ntnu.no/wiki/display/cyborg/)
 - [ ] Update repo READMEs
+
+Pages moved to the [Confluence wiki](https://www.ntnu.no/wiki/display/cyborg/)
+* [Nodes](https://github.com/thentnucyborg/CyborgRobot/wiki/Nodes)
+* [Hardware](https://github.com/thentnucyborg/CyborgRobot/wiki/Hardware)
+* [Software](https://github.com/thentnucyborg/CyborgRobot/wiki/Software)
