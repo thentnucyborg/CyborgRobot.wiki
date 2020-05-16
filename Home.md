@@ -1,5 +1,5 @@
 Where to find information:
-- [Confluence wiki](https://www.ntnu.no/wiki/display/cyborg) for some general info
+- [Confluence wiki](https://www.ntnu.no/wiki/display/cyborg)
 - READMEs within the repo
 - Student reports
 - The Cyborg Guide made in 2017 have some parts that are outdated, but the rest is still valid.
